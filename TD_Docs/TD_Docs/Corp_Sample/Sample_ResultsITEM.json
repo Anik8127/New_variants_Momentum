@@ -1,0 +1,654 @@
+{
+    "status": "Success",
+    "Records": [],
+    "Details": [
+        {
+            "id": 9,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "190610000000",
+            "value": "1728390000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 10,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "489470000000",
+            "value": "227840000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 11,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Compulsorily convertible preference share measured at Fair Value - (gain)/loss",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 12,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Foreign exchange (gain)/loss (net)",
+            "value": "-490000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 13,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Product development/engineering expenses",
+            "value": "27730000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 14,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Other expenses",
+            "value": "243950000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 15,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Amount transferred to capital and other account",
+            "value": "-80580000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 16,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Compulsorily convertible preference share measured at Fair Value - (gain)/loss",
+            "value": "-650000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 17,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Foreign exchange (gain)/loss (net)",
+            "value": "-7480000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 18,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Product development/engineering expenses",
+            "value": "84770000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 19,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Other expenses",
+            "value": "649600000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 20,
+            "corpresultid": 722723,
+            "type": "OtherExpenses",
+            "description": "Amount transferred to capital and other account",
+            "value": "-236770000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 21,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "Automotive and related activity",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 22,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "- Tata and other brands vehicles",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 23,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "(a) Commercial Vehicle",
+            "value": "184310000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 24,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "(b) Passenger Vehicle",
+            "value": "123540000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 25,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "(c) Corporate/Unallocable",
+            "value": "1510000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 26,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "- Vehicle Financing",
+            "value": "9910000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 27,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "- Jaguar and Land Rover",
+            "value": "812630000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 28,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "Less: Intra segment eliminations",
+            "value": "-5800000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 29,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "Others",
+            "value": "15430000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 30,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "Less: Inter segment eliminations",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 31,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "Automotive and related activity",
+            "value": "0",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 32,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "- Tata and other brands vehicles",
+            "value": "0",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 33,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "(a) Commercial Vehicle",
+            "value": "535680000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 34,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "(b) Passenger Vehicle",
+            "value": "359020000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 35,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "(c) Corporate/Unallocable",
+            "value": "4440000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 36,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "- Vehicle Financing",
+            "value": "29470000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 37,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "- Jaguar and Land Rover",
+            "value": "2292620000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 38,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "Less: Intra segment eliminations",
+            "value": "-18500000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 39,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "Others",
+            "value": "44960000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 40,
+            "corpresultid": 722723,
+            "type": "SegmentRevenue",
+            "description": "Less: Inter segment eliminations",
+            "value": "0",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 41,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "Automotive and related activity",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 42,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "- Tata and other brands vehicles",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 43,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "(a) Commercial Vehicle",
+            "value": "17320000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 44,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "(b) Passenger Vehicle",
+            "value": "1740000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 45,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "(c) Corporate/Unallocable",
+            "value": "-550000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 46,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "- Vehicle Financing",
+            "value": "-680000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 47,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "- Jaguar and Land Rover",
+            "value": "60270000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 48,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "Less: Intra segment eliminations",
+            "value": "-90000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 49,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "Others",
+            "value": "2350000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 50,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "Less: Inter segment eliminations",
+            "value": "-360000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 51,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "Automotive and related activity",
+            "value": "0",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 52,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "- Tata and other brands vehicles",
+            "value": "0",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 53,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "(a) Commercial Vehicle",
+            "value": "47030000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 54,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "(b) Passenger Vehicle",
+            "value": "2530000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 55,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "(c) Corporate/Unallocable",
+            "value": "-3590000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 56,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "- Vehicle Financing",
+            "value": "-3630000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 57,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "- Jaguar and Land Rover",
+            "value": "179670000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 58,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "Less: Intra segment eliminations",
+            "value": "-250000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 59,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "Others",
+            "value": "7130000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 60,
+            "corpresultid": 722723,
+            "type": "SegmentProfitLossBeforeTaxAndFinanceCosts",
+            "description": "Less: Inter segment eliminations",
+            "value": "-1050000000",
+            "periodstart": "01-04-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 61,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "Automotive and related activity",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 62,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "- Tata and other brands vehicles",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 63,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "(a) Commercial Vehicle",
+            "value": "341440000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 64,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "(b) Passenger Vehicle",
+            "value": "234510000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 65,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "(c) Corporate/Unallocable",
+            "value": "14330000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 66,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "- Vehicle Financing",
+            "value": "311430000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 67,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "- Jaguar and Land Rover",
+            "value": "2130210000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 68,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "Less: Intra segment eliminations",
+            "value": "-9680000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 69,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "Others",
+            "value": "54150000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 70,
+            "corpresultid": 722723,
+            "type": "SegmentAssets",
+            "description": "Less: Inter segment eliminations",
+            "value": "-16520000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 71,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "Automotive and related activity",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 72,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "- Tata and other brands vehicles",
+            "value": "0",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 73,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "(a) Commercial Vehicle",
+            "value": "229360000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 74,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "(b) Passenger Vehicle",
+            "value": "155930000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 75,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "(c) Corporate/Unallocable",
+            "value": "12560000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 76,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "- Vehicle Financing",
+            "value": "13310000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 77,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "- Jaguar and Land Rover",
+            "value": "1299730000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 78,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "Less: Intra segment eliminations",
+            "value": "-7110000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 79,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "Others",
+            "value": "30970000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        },
+        {
+            "id": 80,
+            "corpresultid": 722723,
+            "type": "SegmentLiabilities",
+            "description": "Less: Inter segment eliminations",
+            "value": "-6360000000",
+            "periodstart": "01-10-2024",
+            "periodend": "31-12-2024"
+        }
+    ]
+}

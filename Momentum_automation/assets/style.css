@@ -1,0 +1,65 @@
+/* Main Dashboard Styling is handled by Bootstrap, but overrides here */
+body {
+    background-color: #f8f9fa;
+}
+
+.value-box {
+    border-left: 5px solid #007bff;
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+/* Print Layout Optimization */
+@media print {
+
+    /* Hide sidebar and navigation elements */
+    .sidebar,
+    #sidebar-wrapper,
+    .nav-pills,
+    #download-btn,
+    .no-print {
+        display: none !important;
+        width: 0 !important;
+    }
+
+    /* Expand main content to full width */
+    .content,
+    .container-fluid {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+    }
+
+    /* Adjust charts for A4 */
+    .card {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+        page-break-inside: avoid;
+        /* Prevent chart split across pages */
+    }
+
+    /* Ensure Plotly charts resize/fit */
+    .js-plotly-plot {
+        width: 100% !important;
+    }
+
+    /* Page Setup */
+    @page {
+        size: A4;
+        margin: 1cm;
+    }
+
+    body {
+        background-color: white;
+        font-size: 12pt;
+    }
+}

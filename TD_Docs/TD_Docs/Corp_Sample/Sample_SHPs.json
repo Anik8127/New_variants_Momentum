@@ -1,0 +1,3090 @@
+{
+    "GeneralInfo": {
+        "ScripCode": "500570",
+        "Symbol": "TATAMOTORS",
+        "MSEISymbol": "NOTLISTED",
+        "ISIN": "INE155A01022",
+        "NameOfTheCompany": "TATA MOTORS LIMITED",
+        "WhetherCompanyIsSME": "false",
+        "ClassOfSecurity": "Equity Shares",
+        "TypeOfReport": "Quarterly",
+        "DateOfReport": "2024-12-31",
+        "DateOfListing": "",
+        "ShareholdingPatternFiledUnder": "Regulation 31 (1) (b)",
+        "WhetherTheListedEntityIsPublicSectorUndertaking": "false"
+    },
+    "MemberTypes": {
+        "AlternativeInvestmentFunds": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "26"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "4691307"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "4691307"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.13"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "4691307"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "4691307"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.13"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.13"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "4691307"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "Banks": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "40"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "493200"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "493200"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.01"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "493200"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "493200"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.01"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.01"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "393445"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "BodiesCorporate": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "6057"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "25080862"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "25080862"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.68"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "25080862"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "25080862"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.68"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.68"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "24979892"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "CentralGovernmentOrPresidentOfIndia": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "3"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "30052"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "30052"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.00"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "30052"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "30052"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.00"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "30052"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "D_DetailsOfSharesHeldByOtherInstitutionsForeign_Context15": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Foreign Institutional Investors"
+            }
+        ],
+        "D_DetailsOfSharesHeldByOtherInstitutionsForeign_Context16": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Foreign Bank"
+            }
+        ],
+        "D_DetailsOfSharesHeldByResidentIndividualShareholdersHoldingNominalShareCapitalInExcessOfRsTwoLakh_Context15": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Estate Of Late Mr. Rakesh Jhunjhunwala"
+            }
+        ],
+        "D_InsuranceCompanies_Context15": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Life Insurance Corporation Of India"
+            }
+        ],
+        "D_MutualFundsOrUti_Context15": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Sbi Nifty 50 Etf"
+            }
+        ],
+        "D_MutualFundsOrUti_Context16": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Icici Prudential Value Discovery Fund"
+            }
+        ],
+        "D_MutualFundsOrUti_Context17": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Hdfc Trustee Company Ltd. A/C Hdfc Top 100 Fund"
+            }
+        ],
+        "D_OthersIndianShareholders_Context15": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Tata Sons Private Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter"
+            }
+        ],
+        "D_OthersIndianShareholders_Context16": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Tata Industries Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context17": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Tata Investment Corporation Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context18": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Ewart Investments Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context19": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Tata Chemicals Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context20": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "The Tata Power Company Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context21": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Tata Steel Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context22": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Simto Investment Company Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context23": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Tata Consumer Products Limited"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context24": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Sir Ratan Tata Trust-VSrinivasan,V Singh, M Mistry,JNTata,DKhambata, NNTata, JehangirHC"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context25": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Sir Dorabji Tata Trust-VSingh, VSrinivasan, NNTata, MehliMistry, PramitJhaveri, DariusKhambata"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context26": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "J R D Tata Trust - Mr V Srinivasan, Mr V Singh"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_OthersIndianShareholders_Context27": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Lady Tata Memorial Trust - Mr. F.K. Kavarana, Dr. P.B. Desai, Dr. M. Chandy"
+            },
+            {
+                "elementname": "TypeOfPromoterShareholding",
+                "value": "Promoter Group"
+            }
+        ],
+        "D_PAC_Public15": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Tata AIA Life Insurance Company Limited"
+            }
+        ],
+        "D_PAC_Public16": [
+            {
+                "elementname": "NameOfTheShareholder",
+                "value": "Tata AIG General Insurance Company Limited"
+            }
+        ],
+        "DetailsOfSharesHeldByOtherInstitutionsForeign_Context15": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "30"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "23790"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "23790"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "23790"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "23790"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "350"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "DetailsOfSharesHeldByOtherInstitutionsForeign_Context16": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "3"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "22697"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "22697"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "22697"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "22697"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "2447"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "DetailsOfSharesHeldByResidentIndividualShareholdersHoldingNominalShareCapitalInExcessOfRsTwoLakh_Context15": [
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "47770260"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "47770260"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "1.3"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "47770260"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "47770260"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "1.3"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "1.3"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "47770260"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            }
+        ],
+        "DirectorsAndDirectorsRelatives": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "4"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "658832"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "658832"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.02"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "658832"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "658832"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.02"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.02"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "658832"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "ForeignCompanies": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "4"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1830050"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1830050"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1830050"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1830050"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.05"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1830050"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "ForeignNationals": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "12"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "69963"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "69963"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.00"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "69963"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "69963"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.00"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.00"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "69963"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "Goverments": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "9"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "2042004"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "2042004"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.06"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "2042004"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "2042004"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.06"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.06"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "2003999"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "Indian": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "8"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "42.58"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "42.58"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "42.58"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1567368597"
+            }
+        ],
+        "InstitutionsDomestic": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "172"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "618189886"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "618189886"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "16.79"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "618189886"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "618189886"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "16.79"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "16.79"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "618080821"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "10363316"
+            }
+        ],
+        "InstitutionsForeign": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "939"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "686839463"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "686839463"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "18.66"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "686839463"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "686839463"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "18.66"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "18.66"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "686795773"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "InstitutionsForeignPortfolioInvestorCatergoryOne": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "840"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "668909624"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "668909624"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "18.17"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "668909624"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "668909624"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "18.17"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "18.17"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "668909624"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "InstitutionsForeignPortfolioInvestorCatergoryTwo": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "66"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "17883352"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "17883352"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.49"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "17883352"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "17883352"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.49"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.49"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "17883352"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "InsuranceCompanies": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "38"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "186556022"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "186556022"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "5.07"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "186556022"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "186556022"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "5.07"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "5.07"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "186555222"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "10363316"
+            }
+        ],
+        "InsuranceCompanies_Context15": [
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "93621068"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "93621068"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "2.54"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "93621068"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "93621068"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "2.54"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "2.54"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "93620268"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            }
+        ],
+        "InvestorEducationAndProtectionFund": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "9720392"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "9720392"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.26"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "9720392"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "9720392"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.26"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.26"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "9720392"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "KeyManagerialPersonnel": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "2"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "314156"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "314156"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.01"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "314156"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "314156"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.01"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.01"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "314156"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "MutualFundsOrUti": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "45"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "403365564"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "403365564"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "10.96"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "403365564"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "403365564"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "10.96"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "10.96"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "403358804"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "MutualFundsOrUti_Context15": [
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "105469181"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "105469181"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "2.87"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "105469181"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "105469181"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "2.87"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "2.87"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "105469181"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            }
+        ],
+        "MutualFundsOrUti_Context16": [
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "54921265"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "54921265"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "1.49"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "54921265"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "54921265"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "1.49"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "1.49"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "54921265"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            }
+        ],
+        "MutualFundsOrUti_Context17": [
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "46145250"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "46145250"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "1.25"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "46145250"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "46145250"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "1.25"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "1.25"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "46145250"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            }
+        ],
+        "NBFCsRegisteredWithRbi": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "18"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1666499"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1666499"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1666499"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1666499"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.05"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1666499"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "NonInstitutions": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "6460995"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "806684376"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "570"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "806684946"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "21.91"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "806684376"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "806684376"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "21.91"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "21.91"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "798187971"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "NonResidentIndians": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "56335"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "30120378"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "30120378"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.82"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "30120378"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "30120378"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.82"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.82"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "28787435"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherFinancialInstitutions": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "2"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1750"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1750"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.00"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1750"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1750"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.00"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.00"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherIndianShareholders": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "8"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "42.58"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "42.58"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "42.58"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1567368597"
+            }
+        ],
+        "OtherInstitutionsForeign": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "33"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "46487"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "46487"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.00"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "46487"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "46487"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.00"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.00"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "2797"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherNonInstitutions": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "57820"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "17700830"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "17700830"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.48"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "17700830"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "17700830"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.48"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.48"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "17698800"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherNonInstitutions_Context15": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "121"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "2666862"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "2666862"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.07"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "2666862"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "2666862"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.07"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.07"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "2665112"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherNonInstitutions_Context16": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "71337"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "71337"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "71337"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "71337"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "71057"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherNonInstitutions_Context17": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "648"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1694266"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1694266"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1694266"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1694266"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.05"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1694266"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherNonInstitutions_Context18": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "57019"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "13169387"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "13169387"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.36"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "13169387"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "13169387"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.36"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.36"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "13169387"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherNonInstitutions_Context19": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "30"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "98778"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "98778"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "98778"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "98778"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "98778"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OtherNonInstitutions_Context20": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "200"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "200"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "200"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "200"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "200"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "OthersIndianShareholders_Context15": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1478263541"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1478263541"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "40.16"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1478263541"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1478263541"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "40.16"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "40.16"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1478263541"
+            }
+        ],
+        "OthersIndianShareholders_Context16": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "72203630"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "72203630"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "1.96"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "72203630"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "72203630"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "1.96"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "1.96"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "72203630"
+            }
+        ],
+        "OthersIndianShareholders_Context17": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "11000000"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "11000000"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.3"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "11000000"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "11000000"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.3"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.3"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "11000000"
+            }
+        ],
+        "OthersIndianShareholders_Context18": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "3383746"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "3383746"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.09"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "3383746"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "3383746"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.09"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.09"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "3383746"
+            }
+        ],
+        "OthersIndianShareholders_Context19": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1966294"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1966294"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1966294"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1966294"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.05"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1966294"
+            }
+        ],
+        "OthersIndianShareholders_Context20": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "391803"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "391803"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.01"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "391803"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "391803"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.01"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.01"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "391803"
+            }
+        ],
+        "OthersIndianShareholders_Context21": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "100000"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "100000"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "100000"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "100000"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "100000"
+            }
+        ],
+        "OthersIndianShareholders_Context22": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "59583"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "59583"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "59583"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "59583"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "59583"
+            }
+        ],
+        "OthersIndianShareholders_Context23": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "0"
+            }
+        ],
+        "OthersIndianShareholders_Context24": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "0"
+            }
+        ],
+        "OthersIndianShareholders_Context25": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "0"
+            }
+        ],
+        "OthersIndianShareholders_Context26": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "0"
+            }
+        ],
+        "OthersIndianShareholders_Context27": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "0"
+            }
+        ],
+        "PAC_Public15": [
+            {
+                "elementname": "NumberOfShares",
+                "value": "5036252"
+            }
+        ],
+        "PAC_Public16": [
+            {
+                "elementname": "NumberOfShares",
+                "value": "5327064"
+            }
+        ],
+        "ProvidentFundsOrPensionFunds": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "1"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "11944439"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "11944439"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.32"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "11944439"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "11944439"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.32"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.32"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "11944439"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "PublicShareholding": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "6462115"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "2113755729"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "570"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "2113756299"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "57.42"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "2113755729"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "2113755729"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "57.42"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "57.42"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "2105068564"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "10363316"
+            }
+        ],
+        "ResidentIndividualShareholdersHoldingNominalShareCapitalInExcessOfRsTwoLakh": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "84"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "101631677"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "101631677"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "2.76"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "101631677"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "101631677"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "2.76"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "2.76"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "101523257"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "ResidentIndividualShareholdersHoldingNominalShareCapitalUpToRsTwoLakh": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "6340676"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "619557236"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "570"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "619557806"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "16.83"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "619557236"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "619557236"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "16.83"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "16.83"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "612605194"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "ShareholdingOfPromoterAndPromoterGroup": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "8"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "42.58"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "1567368597"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "42.58"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "42.58"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1567368597"
+            }
+        ],
+        "ShareholdingPattern": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "6462123"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "3681124326"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "570"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "3681124896"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "100.00"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "3681124326"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "3681124326"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "100.00"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "100.00"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "3672437161"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "10363316"
+            }
+        ],
+        "SovereignWealthFundsDomestic": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "2"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "9471105"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "9471105"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.26"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "9471105"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "9471105"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.26"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.26"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "9471105"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ],
+        "StateGovernmentsOrGovernors": [
+            {
+                "elementname": "NumberOfShareholders",
+                "value": "6"
+            },
+            {
+                "elementname": "NumberOfFullyPaidUpEquityShares",
+                "value": "2011952"
+            },
+            {
+                "elementname": "NumberOfPartlyPaidUpEquityShares",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShares",
+                "value": "2011952"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageOfTotalNumberOfShares",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfVotingRightsHeldBySameClassOfSecurities",
+                "value": "2011952"
+            },
+            {
+                "elementname": "NumberOfVotingRights",
+                "value": "2011952"
+            },
+            {
+                "elementname": "PercentageOfTotalVotingRights",
+                "value": "0.05"
+            },
+            {
+                "elementname": "ShareholdingAsAPercentageAssumingFullConversionOfConvertibleSecuritiesAndWarrants",
+                "value": "0.05"
+            },
+            {
+                "elementname": "NumberOfEquitySharesHeldInDematerializedForm",
+                "value": "1973947"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryOne",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryTwo",
+                "value": "0"
+            },
+            {
+                "elementname": "NumberOfShareUnderSubCategoryThree",
+                "value": "0"
+            }
+        ]
+    }
+}

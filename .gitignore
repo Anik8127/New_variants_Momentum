@@ -7,7 +7,7 @@
 *.log
 
 # Ignore JSON files
-*.json
+ *.json
 
 # Ignore text files
 *.txt
@@ -39,7 +39,7 @@ stocksList
 # Ignore shell script files
 *.sh
 
-*.csv
+# *.csv
 
 *.jpg
 *.jpeg

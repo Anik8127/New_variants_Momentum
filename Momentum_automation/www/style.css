@@ -1,0 +1,51 @@
+/* Main Dashboard Styling */
+body {
+    background-color: #f8f9fa;
+}
+
+.value-box-card {
+    border-left: 5px solid #007bff;
+}
+
+/* Print Layout Optimization */
+@media print {
+    /* Hide sidebar and navigation */
+    .sidebar-content,
+    .bslib-sidebar-layout > .sidebar, 
+    .navbar,
+    #download_btn,
+    .noprint {
+        display: none !important;
+        width: 0 !important;
+    }
+
+    /* Expand main content */
+    .bslib-sidebar-layout > .main {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Adjust charts for A4 */
+    .card {
+        border: none !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+    }
+    
+    /* Ensure Plotly charts resize/fit */
+    .js-plotly-plot {
+        width: 100% !important;
+    }
+
+    /* Page margins */
+    @page {
+        size: A4;
+        margin: 1cm;
+    }
+    
+    body {
+        background-color: white;
+        font-size: 12pt;
+    }
+}

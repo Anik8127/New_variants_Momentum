@@ -1,0 +1,214 @@
+import logging
+import os
+import sys
+from datetime import date
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from dateutil.relativedelta import relativedelta
+
+# Import functions from the parent directory
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
+from Momentum_daily_backup_nov import fetch_truedata_history, generate_buy_hold_file
+
+UNIVERSE_FILE = r"C:\Users\anike\Desktop\Ocean_dev\Momentum Handover\momentum_backtests\Universe\Nifty_500_2025_Apr.csv"
+OUTPUT_ROOT = r"C:\Users\anike\Desktop\Ocean_dev\Momentum Handover\momentum_backtests\backtest 2"
+BUY_HOLD_OUTPUT_FOLDER = r"C:\Users\anike\Desktop\Ocean_dev\Momentum Handover\momentum_backtests\backtest 2"
+BUY_HOLD_RESULT_FILE = os.path.join(BUY_HOLD_OUTPUT_FOLDER, 'buy_hold_top20.xlsx')
+BUY_HOLD_BENCHMARK_FILE = os.path.join(BUY_HOLD_OUTPUT_FOLDER, 'buy_hold_today.xlsx')
+MAX_ENTRY_PRICE = 7500
+
+
+def run_momentum_strategy(universe_file, start_date, end_date, top_n, output_root=OUTPUT_ROOT):
+    if universe_file.endswith('.csv'):
+        stock_list = pd.read_csv(universe_file)[['Symbol', 'ISIN Code']]
+    else:
+        stock_list = pd.read_excel(universe_file)[['Symbol', 'ISIN Code']]
+
+    stock_list['Ticker'] = stock_list['Symbol']
+    symbol_list = stock_list['Symbol'].tolist()
+    universe_name = Path(universe_file).stem
+    output_dir = os.path.join(output_root, f"{universe_name}_{top_n}_stocks_results")
+    os.makedirs(output_dir, exist_ok=True)
+
+    # Clean old window results and master file mapping if exists
+    for file_name in os.listdir(output_dir):
+        if file_name.startswith('momentum_') and file_name.endswith('.xlsx'):
+            os.remove(os.path.join(output_dir, file_name))
+    master_file_path = os.path.join(output_dir, 'master_momentum_summary.xlsx')
+    if os.path.exists(master_file_path):
+        os.remove(master_file_path)
+
+    total_start = pd.to_datetime(start_date)
+    total_end = pd.to_datetime(end_date)
+
+    print(f"\nDownloading price data for {len(symbol_list)} symbols...")
+    data, errors = fetch_truedata_history(symbol_list, duration='10 Y', bar_size='EOD')
+    if data.empty:
+        raise ValueError('Ranking fetch returned no data. Check TrueData connectivity and universe symbols.')
+
+    data = data[['Date', 'Close', 'Ticker']].copy()
+    data['Date'] = pd.to_datetime(data['Date'])
+    data.drop_duplicates(subset=['Date', 'Ticker'], inplace=True)
+    print('Failed tickers:', errors)
+
+    prices_all = data.pivot(index='Date', columns='Ticker', values='Close').sort_index()
+
+    windows = []
+    current_start = total_start
+    while True:
+        current_end = current_start + relativedelta(months=6)
+        if current_end > total_end:
+            break
+        window_prices = prices_all.loc[
+            (prices_all.index >= current_start) & (prices_all.index < current_end)
+        ].copy()
+        if not window_prices.empty:
+            windows.append((current_start, current_end, window_prices))
+        current_start += relativedelta(months=1)
+
+    print(f"Created {len(windows)} rolling windows.")
+
+    for start, end, prices in windows:
+        file_suffix = f"{start.strftime('%Y%m%d')}_{end.strftime('%Y%m%d')}"
+        print(f"Processing window: {start.date()} to {end.date()}")
+
+        prices.dropna(axis=1, how='all', inplace=True)
+        if prices.empty:
+            continue
+
+        monthclose = prices.groupby(prices.index.strftime('%Y-%m')).tail(1)
+        monthstart = prices.groupby(prices.index.strftime('%Y-%m')).head(1)
+        monthstart.index = monthclose.index
+        monchange = (monthclose - monthstart) / monthstart
+        momentum = ((monchange + 1).product() - 1) * 100
+
+        daily_ret = prices.pct_change(fill_method=None)
+        positivechange = (daily_ret[daily_ret > 0].count() / daily_ret.count()) * 100
+        negativechange = (daily_ret[daily_ret < 0].count() / daily_ret.count()) * 100
+        
+        # New Metric: Average Daily Return on Negative Days
+        # This will be a negative number typically, e.g., -0.012 (-1.2%)
+        avg_neg_ret = daily_ret[daily_ret < 0].mean()
+        
+        current_price = prices.ffill().iloc[-1].rename('Current_Price')
+
+        result = pd.concat([positivechange, negativechange, momentum, avg_neg_ret, current_price], axis=1, join='inner')
+        result.columns = ['Positive', 'Negative', 'Momentum', 'Avg_Neg_Daily_Ret', 'Current_Price']
+        result = result.reset_index().rename(columns={'index': 'Ticker'})
+        result = pd.merge(result, stock_list[['Ticker', 'ISIN Code']], on='Ticker', how='left')
+
+        ranked = result.copy()
+        
+        # First filter: Only stocks with positive momentum
+        ranked = ranked[ranked['Momentum'] > 0].copy()
+        
+        if ranked.empty:
+            print(f"No positive momentum stocks for rebalance month ending {end.date()}; skipping window.")
+            continue
+            
+        # Calculation for Rank based on Momentum and FIP
+        ranked['Rank_Mom'] = ranked['Momentum'].rank(method='min', ascending=False)
+        ranked['FIP'] = ranked['Negative'] - ranked['Positive']
+        ranked.dropna(subset=['FIP'], inplace=True)
+        ranked['FIP_rank'] = ranked['FIP'].rank(method='first', ascending=True)
+        ranked['Combined_Rank'] = ranked['Rank_Mom'] + ranked['FIP_rank']
+        
+        # Original sequence logic: Arrange on Combined_Rank logic first
+        ranked = ranked.sort_values(by=['Combined_Rank', 'Momentum'], ascending=[True, False]).copy()
+        
+        # New re-arrangement: Sort based on smallest Negative Deviation
+        # Use simple absolute value: smaller deviation -> value is closer to 0 
+        ranked['Negative_Dev_Abs'] = ranked['Avg_Neg_Daily_Ret'].abs()
+        
+        # Re-arrange: Sort by Negative_Dev_Abs ascending, tie-break with the historical Combined_Rank
+        ranked = ranked.sort_values(by=['Negative_Dev_Abs', 'Combined_Rank'], ascending=[True, True]).copy()
+        
+        ranked['Overall_Rank'] = range(1, len(ranked) + 1)
+
+        # Apply specific ticker removals conditionally based on month (as per original logic)
+        if end.strftime('%Y-%m-%d') == '2026-01-01':
+            ranked = ranked[~ranked['Ticker'].isin(['MARUTI', 'PTCIL'])]
+
+        ranked = ranked[ranked['Current_Price'] < MAX_ENTRY_PRICE].copy()
+        if ranked.empty:
+            print(f"No stocks below {MAX_ENTRY_PRICE} for rebalance month ending {end.date()}; skipping window.")
+            continue
+
+        ranked = ranked.head(top_n).copy()
+        ranked['Real_Rank'] = range(1, len(ranked) + 1)
+        ranked['End_Date'] = end.strftime('%Y-%m-%d')
+
+        output_file = os.path.join(output_dir, f"momentum_{file_suffix}.xlsx")
+        ranked.to_excel(output_file, index=False)
+
+    master_data = []
+    for file_name in sorted(os.listdir(output_dir)):
+        if file_name.startswith('momentum_') and file_name.endswith('.xlsx'):
+            month_df = pd.read_excel(os.path.join(output_dir, file_name))
+            # Collecting selected fields to view in master_momentum_summary
+            selected_df = month_df[['End_Date', 'ISIN Code', 'Ticker', 'Real_Rank', 'Current_Price', 'Momentum', 'Avg_Neg_Daily_Ret', 'Negative_Dev_Abs', 'FIP', 'Combined_Rank']].copy()
+            master_data.append(selected_df)
+
+    if not master_data:
+        raise ValueError('No monthly ranking files were created, so the master summary could not be built.')
+
+    master_df = pd.concat(master_data, ignore_index=True)
+    master_df.to_excel(master_file_path, index=False)
+    logging.info(f"Master ranking file saved to: {master_file_path}")
+    return master_file_path
+
+
+def run_ranking_and_buy_hold_pipeline(
+    universe_file=UNIVERSE_FILE,
+    ranking_start_date='2022-10-01',
+    ranking_end_date=None,
+    top_n=20,
+    buy_hold_start_date='2023-04-01',
+    buy_hold_inception_date='2023-04-01',
+):
+    ranking_end_date = ranking_end_date or date.today().strftime('%Y-%m-%d')
+    master_file_path = run_momentum_strategy(
+        universe_file=universe_file,
+        start_date=ranking_start_date,
+        end_date=ranking_end_date,
+        top_n=top_n,
+        output_root=OUTPUT_ROOT,
+    )
+
+    # ---------------------------------------------------------
+    # HEDGE LOGIC SUMMARY (managed by Momentum_daily_backup_nov):
+    # ---------------------------------------------------------
+    # Initial Start: 75% Equity / 25% Gold (GOLDBEES).
+    # Month-on-Month Hedge Allocations (starting Dec 2025):
+    #  - Dec 2025 & Jan 2026: Hedge transitions to 60% GOLDBEES, 20% SILVERBEES, 20% MOGSEC.
+    #  - Feb 2026: SILVERBEES is exited. Its capital is split 40% to GOLDBEES and 60% to MOGSEC.
+    #  - Mar 2026 onwards: MOGSEC is exited. Its capital transitions into LIQUIDCASE.
+    # All dynamic rebalancing rules are inherited precisely from generate_buy_hold_file.
+    # ---------------------------------------------------------
+    buy_hold_df, benchmark_df = generate_buy_hold_file(
+        input_file=master_file_path,
+        output_folder=BUY_HOLD_OUTPUT_FOLDER,
+        result_file=BUY_HOLD_RESULT_FILE,
+        benchmark_file=BUY_HOLD_BENCHMARK_FILE,
+        start_date=buy_hold_start_date,
+        end_date=ranking_end_date,
+        inception_date=buy_hold_inception_date,
+        equity_allocation=75,
+        gold_allocation=25,
+        show_plot=False,  # Changed to false for easier command line execution
+        export_benchmark=True,
+    )
+
+    return master_file_path, buy_hold_df, benchmark_df
+
+
+def main():
+    master_file_path, _, _ = run_ranking_and_buy_hold_pipeline()
+    print(f"Ranking master file: {master_file_path}")
+    print(f"Buy-hold file: {BUY_HOLD_RESULT_FILE}")
+
+
+if __name__ == '__main__':
+    main()

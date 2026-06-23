@@ -48,3 +48,10 @@ stocksList
 *.__pycache__
 #Ignore parquet files
 *.parquet
+# Ignore markdown and older excel files
+*.md
+*.xls
+
+*.pbix
+*.zip
+*.png
